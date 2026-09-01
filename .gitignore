@@ -1,0 +1,8 @@
+/vendor/
+/.env
+/backend/rate-limit/
+/backend/data/*.sqlite
+/backend/data/*.sqlite-*
+/backend/data/*.mmdb
+/backend/data/login-rate/
+/backend/data/request-rate/

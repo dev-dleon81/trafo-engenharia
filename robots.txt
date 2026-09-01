@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /backend/
+Disallow: /painel-acessos/
+
+Sitemap: https://www.trafoengenharia.com.br/sitemap.xml
